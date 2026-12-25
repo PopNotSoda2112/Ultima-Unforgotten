@@ -1,14 +1,17 @@
-# Ultima: Frost and Ember
+# Ultima: Unforgotten
 
-Welcome to Frost and Ember, an Ultima Online shard, a fork of Ultima: Memento by Tsai. You'll find the classic sprawling world you know, along with a new story to uncover, a lot of quality-of-life improvements and a reworked balance across crafting, combat and character progression. This guide covers what's different here and how to get started.
+*An old world, rekindled.*
+
+Welcome to Ultima: Unforgotten, an Ultima Online shard, a fork of Ultima: Memento by Tsai. You'll find the classic sprawling world you know, along with a new story to uncover, a lot of quality-of-life improvements and a reworked balance across crafting, combat and character progression. This guide covers what's different here and how to get started.
 
 Come and say hello on our Discord: https://discord.gg/JHSqAcf7XW
 
 ## Downloads
 
-Download the latest version from the [Releases page](https://github.com/PopNotSoda2112/Frost-and-Ember/releases/latest).
+Download the latest version from the [Releases page](https://github.com/PopNotSoda2112/Ultima-Unforgotten/releases/latest).
 
-- **Windows client** (`.zip`) and **Linux client** (`.tar.gz`): the TazUO launcher and client, with the shard's maps, artwork and music, ready to play.
+- **Launcher** for **Windows** (`.exe`) and **Linux** (`.tar.gz`): the easiest way in. Open it, choose a folder, and it downloads the game and keeps it up to date.
+- **Windows client** (`.zip`) and **Linux client** (`.tar.gz`): the whole game in one download, with the launcher, the TazUO client and the shard's maps, artwork and music.
 - **Server** for **Windows** (`.zip`) and **Linux** (`.tar.gz`): a fresh world, ready to host. See [Hosting your own server](#hosting-your-own-server) below.
 
 ---
@@ -29,7 +32,7 @@ This is a long, original quest line that runs through Britain, Lornmere, and oth
 
 ## Guiding principles
 
-My guiding principles for Frost and Ember:
+My guiding principles for Ultima: Unforgotten:
 
 1. Open source, so the whole community can use it and build on it.
 2. Keep the general feel of Ruins & Riches.
@@ -46,12 +49,17 @@ My guiding principles for Frost and Ember:
 
 ## Installing and playing
 
-1. Download the client for your system from the shard's Releases page: **Windows** (`.zip`) or **Linux** (`.tar.gz`). Unpack it wherever you like and keep the folder together.
-2. Open **TazUOLauncher.exe** on Windows, or **TazUOLauncher** on Linux.
-3. Select **Ultima: Frost and Ember**, let any TazUO updates finish, and click **Play**.
-4. At the login screen, type the username and password you want. If the account doesn't exist yet, the server creates it for you, so remember what you typed.
+1. Download the launcher for your system from the shard's Releases page: **Windows** (`Ultima-Unforgotten-Launcher-Windows.exe`) or **Linux** (`Ultima-Unforgotten-Launcher-Linux.tar.gz`, which you unpack first).
+2. Open it. The first time, Windows may warn that it doesn't recognise the program: choose **More info**, then **Run anyway**.
+3. The launcher suggests `Games/Ultima Unforgotten` in your home folder for the game. Click **Change…** at the bottom of the window to pick another folder, then click **Install**. The launcher downloads the game there, about 3.2 GB, and adds shortcuts to your desktop and your Start menu or app menu. The shortcuts open the launcher file you downloaded, so leave it where it is, or move it somewhere you like before you open it the first time.
+4. While it downloads, you can click **Cancel** to stop; your game stays as it was until everything has arrived. When it's up to date, click **Play**. The launcher stays open, so you can click **Play** again to play a second account at the same time.
+5. At the login screen, type the username and password you want. If the account doesn't exist yet, the server creates it for you, so remember what you typed.
 
-The launcher keeps the TazUO client up to date by itself, so leave the `TazUO` folder to it and don't put your own files there. The shard's own maps, artwork and music are in the `Shared/GameData` folder, and the shard posts a new download when those change. If the launcher won't open, `Start-Client-Direct-Windows.cmd` or `Start-Client-Direct-Linux.sh` starts the game directly, without checking for updates.
+The launcher is the only thing you need to open each time you play. The game folder is shown at the bottom of the window. To move the game somewhere else later, click **Change…**, pick a folder and click **Install**: the launcher downloads the game there and uses it from then on. Your first folder stays as it was, with its saved login and settings, so you can change back to it.
+
+If you'd rather download everything at once, the Releases page also has the whole game as a **Windows** (`.zip`) or **Linux** (`.tar.gz`) package. Unpack it wherever you like, keep the folder together, and open `UltimaUnforgottenLauncher.exe` or `UltimaUnforgottenLauncher` inside it.
+
+The launcher keeps the game up to date by itself: the TazUO client and the shard's maps, artwork and music. It downloads only what changed, so leave the `TazUO` and `Shared` folders to it and don't put your own files there. Your saved login and TazUO options stay as you set them. The **Server** choice in the launcher picks where you play: the Ultima: Unforgotten server, your own server on this computer, or another server's address. Beside it you can see whether that server is up and, when the server reports it, how many players are in the world. If the launcher won't open, `Start-Client-Direct-Windows.cmd` or `Start-Client-Direct-Linux.sh` starts the game directly, without checking for updates.
 
 Two settings start out differently from a plain TazUO install. Click-to-walk pathfinding is off, and you can turn it on in TazUO's options if you like it. You talk to NPCs by double-clicking them, which you can switch off under **Double Click Talk** in `[help` → Preferences.
 
@@ -117,6 +125,11 @@ Characters who choose The Star are the exception, and begin without a token, a T
 - At 100 skill, any effect that does land on you lasts **up to half as long**, 0.5% shorter per point.
 - At 100 skill or more, **poison hits you one level weaker**, which makes you immune to Lesser poison.
 
+**Special moves** are up to five moves per weapon, unlocked at 70, 80, 90, 100 and 110 in both Tactics and your weapon's skill.
+- **Choosing them:** press the scroll button at the bottom of the special move bar. Each slot can hold any move found on that type of weapon, so bows pick from bow moves and maces from mace moves.
+- Your choices are saved for every weapon of the same kind. Set up one katana, and the next one you pick up is ready to use.
+- Prefer the weapon's own moves? Leave them as they are, or bring them back with one button.
+
 **Weapons, armour and shields** wear as they did in Memento.
 - **Repairs wear gear down,** so it pays to learn a craft or find a crafter. Every repair fills an item to its maximum, but may lower that maximum:
 
@@ -128,7 +141,7 @@ Characters who choose The Star are the exception, and begin without a token, a T
 
   For example, a merchant takes a 0/50 sword to 45/45, while a crafter with 100 skill takes it to 50/50. Crafting skills come from the secondary skill pool, so any character can learn to mend their own gear.
 - **Crafters:** choose **Repair** in your crafting menu, and a window lists everything you wear or carry that your craft can mend, with your chance of losing maximum. Repairs never fail. To make a repair contract or pick one item, choose **Choose an item yourself**.
-- **Repairing for other players:** choose **Repair another player's gear** in that window, or target a player with **Repair**, and name your price per point of durability (0 for a friend). They see a list of their own damaged gear that your craft can mend, with each item's price and your chance of costing maximum durability, and untick anything they want to leave. When they accept, you repair it where it is, so nobody hands anything over. They pay from their backpack and then their bank, and the gold goes to your bank. Stay within 3 paces until they answer, and keep your tool on you (and a forge and anvil nearby for smithing). An offer lasts 5 minutes.
+- **Repairing for other players:** click on a player and choose **Repair**, or choose **Repair another player's gear** in the window above. They're asked first, and once they agree, you both see the damaged gear they carry that your craft can mend. You name a price per point of durability (0 for a friend) and can change it at any time, while they tick what they'd like repaired. When they accept, you repair it where it is, so nobody hands anything over. They pay from their backpack and then their bank, and the gold goes to your bank. Stay within 3 paces of each other, and keep your tool on you (and a forge and anvil nearby for smithing).
 
 ![A crafter naming a price to repair another player's gear](images/repair-service-price.png)
 
@@ -211,7 +224,7 @@ Characters who choose The Star are the exception, and begin without a token, a T
 
 - **Selling a container:** drop a bag or other container on a merchant, and a sell window lists everything inside that they'll buy, already ticked. Untick anything you want to keep, then press Sell. You can switch to the classic sell window in `[help` → Container Sell.
 - **Black markets:** many merchants have a **Black Market** option with rare-material goods from their trade. Magic merchants also keep small lots of hard-to-find scrolls, brews and potions, and herbalists keep rare plants. Their stock changes at each restock, and scrolls bought this way can't be added to a spellbook.
-- **Transmogrify:** click a piece of gear in your backpack and choose **Transmogrify: Consume** to destroy it and add its look to your account's wardrobe. Click other gear of the same kind and choose **Transmogrify: Change Appearance** to give it that look, or type `[wardrobe` to see your collection. It only changes how the item looks, and the look goes back if the item leaves your hands.
+- **Transmogrify:** click a piece of gear in your backpack and choose **Transmogrify: Consume** to destroy it and add its look to your account's wardrobe. Click other gear of the same kind and choose **Transmogrify: Change Appearance** to give it that look, or type `[wardrobe` to see your collection. The window shows your character wearing the new look before you apply it. You can switch on a glow for gear with a look you don't have yet in the options, under Containers, and bind the **TransmogrifyItem** macro action to a key or mouse button to transmogrify whatever is under your cursor. It only changes how the item looks, and the look goes back if the item leaves your hands.
 
 - **Trading gold:** to trade with another player, click them and choose **Trade**, type `[Trade` and target them, or drop an item on them. A gold window opens beside the trade window. It shows your own gold, in your backpack and your bank. Type what you want to give and press **Set**, and a check for that amount appears on your side of the trade, so you both see it. Your gold stays where it is until the trade completes, and if the trade is cancelled the check simply disappears. Setting an amount clears both checkmarks, so check the trade again before accepting. When you both accept, the gold comes from your backpack first and then your bank, and goes into the other player's bank.
 
@@ -284,6 +297,7 @@ Press the **Treasury** button in `[help` at any time for the full explanation of
 ## Travel
 
 - **Mark** works in most locations now, except for dungeons, Skara Brae, Bottles and a few other places. Recall, Mark, Elemental Void and Elemental Rune scrolls work at any skill, so anyone can mark a rune and travel to it with them.
+- **The world map** shows the towns of Sosaria, its moongates, banks, healers, stables and docks, and the entrances of its Easy and Normal dungeons. The harder dungeons are left for you to find. Open the map with **World Map** in TazUO's menu, and right-click it to switch each kind of marker on or off.
 - Everything else about travel works as you'd expect.
 
 ---
@@ -320,7 +334,7 @@ The server is free to download and run, for yourself or for a group of friends. 
 - **Linux:** it needs Mono (the `mono-complete` package on most distributions). Run `./start-server.sh`.
 - **Network:** players connect on TCP port 2593, so open or forward that port to the server.
 - **Your owner account:** run the very first start in a visible console window, because the server asks there whether to create the owner account. Answer yes and choose a name and a strong password before anyone logs in. The server also makes a ready-made admin character, Dungeon Master, on that account, and any other character you make on it is an ordinary player. Players' accounts are then created automatically the first time they log in.
-- **Pointing a client at your server:** set `"ip"` in the client's `Profiles/Settings/frost-and-ember.json` to your server's address.
+- **Playing on your server:** in the launcher's **Server** choice, pick **My own server on this computer**, or **Another server** and type its address.
 - **Updating:** when a new version comes out, replace the server's files but keep your `Saves` folder and your own `Info/Scripts/Settings.cs`.
 - **Starting over:** to begin again with a fresh world, stop the server and replace its `Saves` folder with the one from a freshly unpacked server package. This removes every account and character too.
 
