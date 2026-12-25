@@ -2,6 +2,9 @@
 
 *An old world, rekindled.*
 
+![Ultima: Unforgotten](images/banner.png)
+
+
 Welcome to Ultima: Unforgotten, an Ultima Online shard, a fork of Ultima: Memento by Tsai. You'll find the classic sprawling world you know, along with a new story to uncover, a lot of quality-of-life improvements and a reworked balance across crafting, combat and character progression. This guide covers what's different here and how to get started.
 
 Come and say hello on our Discord: https://discord.gg/JHSqAcf7XW
@@ -16,11 +19,87 @@ Download the latest version from the [Releases page](https://github.com/PopNotSo
 
 ---
 
+## What's different here
+
+Until December 2026 we were called Ultima: Frost and Ember. That name came from our main story, but the shard has grown into much more than one quest line. Frost and Ember lives on as the name of the story, and this is what you'll find around it. The sections further down cover most of it in detail.
+
+**Your characters**
+
+- **Choose your start.** Pick from 11 starting kits, from Knight and Samurai to Tamer and Dark Arts, along with four extras of your choice.
+- **Two skill pools.** Crafting, gathering and other secondary skills have their own pool of 600 points, which can grow to 700. You can be a full fighter or mage and still have a trade.
+- **Made for several characters.** Your characters share one bank, gold and items alike, and they can claim each other's stabled pets. The ones you aren't playing build up a rested bonus to their skill gains.
+
+![The stables, where your characters can claim each other's pets](images/stables.png)
+
+- **A reason to be Human.** Humans get extra stats, 250 Luck and higher maximum resistances.
+- **Shared discoveries.** If you switch it on, a character's moongates also lead to lands your other characters have found.
+- **A skills journal.** All your skills are laid out in a two-page book, where you can use them, lock them or hide the ones you don't need.
+
+**Combat**
+
+- **Choose your special moves.** Each weapon has up to five, and you can fill the slots with any move found on that type of weapon. The weaker moves have been improved, so there are more worth picking.
+- **Learn by fighting.** Samurai swords train Bushido, ninja weapons train Ninjitsu, and other weapons train skills of their own. Your pets' kills can train Taming as well.
+- **Armour that matters.** Armour is the main source of your resistances, and crafted armour is the best you can get. Armour and clothing made for men or women can be worn by any character.
+- **A new role for Magic Resistance.** It can shrug off curses, paralysis, poison and other effects entirely, and shortens the ones that get through.
+- **Easier bard songs.** The buff songs cost no mana and last an hour, and instruments never wear out.
+- **Debuff timers.** Creatures' health bars show the curses and poisons on them, and how long each one has left.
+
+![A poisoned ettin's health bar, with the time left on each debuff](images/debuffs.png)
+
+- **Shorter champion spawns.** They take half as many kills, with the same rewards.
+
+**Crafting, gathering and cooking**
+
+- **Every recipe from the start.** All you need is the skill and the materials.
+- **Better gathering.** Ore veins and other resources hold more, and you can mine from the saddle.
+- **Crafters are worth knowing.** Merchants wear your gear down when they repair it, but a crafter with 100 skill doesn't. You can repair another player's gear in a window you both share, and name your own price.
+- **Shoppe orders.** Crafters get new orders every hour, and they pay well.
+- **Cooking with a purpose.** There's no hunger or thirst. Instead, player cooks can make 21 special dishes that help you regenerate and learn skills faster, including some for vampyres, zombis and other monster races.
+
+**Loot, trading and storage**
+
+- **Transmogrify.** Collect the looks of armour, clothing, shields and weapons in a wardrobe for your whole account, then use them on your own gear. You can see your character wearing a look before you apply it.
+
+![The wardrobe, where your account's looks are collected](images/wardrobe.png)
+
+- **A marketplace.** Search and buy from almost every player-run vendor in the world in one window, from any town or your own house.
+- **No item weight.** Your backpack holds a number of items instead, and you can upgrade it from 50 up to 150.
+- **Gold is gold.** Loot drops as gold, so there's no more sorting copper, silver and gems.
+- **Your kind of looting.** Loot with a single click if you like, and choose which kinds of items that includes.
+- **Keep your items safe.** Type `[keep` and choose the things you want to hold on to. They won't be sold, broken down or thrown away by mistake.
+- **Quick selling.** Drop a whole bag on a merchant to sell what's in it. Anything you've marked to keep is left out.
+- **Easy identifying.** Merchants can identify everything in your backpack from one window, or you can use your own skills on a whole bag at once.
+- **Easy gold trading.** Type the amount in the trade window and it's paid from your backpack or bank, so there's no need to carry gold around.
+- **Black markets.** Many merchants keep a small stock of rare goods that changes over time.
+- **Treasuries.** Friends and guilds can share one bank between their accounts.
+
+**The world**
+
+- **An original story.** Frost and Ember is a long quest line with two routes, new areas and its own music.
+- **Job boards.** The Royal Expeditionary Society offers hunts, purges and recoveries for three levels of difficulty, with optional challenges for extra pay. Sailors have a board of their own.
+- **Easier travel.** Anyone can use Mark and Recall scrolls, whatever their skill, and ships sail 25% faster.
+- **World map markers.** The map shows Sosaria's towns, moongates, banks, healers, stables and docks, along with its easier dungeons. The harder ones are yours to find.
+
+![The world map around Britain, with the city's bank, healer, stable and docks marked](images/world-map.png)
+
+
+**Our launcher and client**
+
+- **One small download.** Our launcher installs the game on Windows or Linux and keeps it up to date. It also shows whether the server is up and how many people are playing.
+- **Our own client.** The game comes with our own version of TazUO, set up for the shard. New characters start with a ready-made layout, which you can change however you like.
+- **Spells on any key.** The macro editor lists the spells of every school, from Holy Man and Death Knight to Jester and Druid.
+- **Your choice of container windows.** Use a grid or the original window for your backpack, your bank and everything else.
+
+---
+
 ## The story: Frost and Ember
 
 The village of Lornmere on the Serpent Island was frozen solid in a single night, people and all. The Crown's inquiry laid the blame on a company of adventurers from Sosaria, who were said to have disturbed unstable artefacts in some nearby ruins. In response, Lord British founded the Royal Expeditionary Society, which was charged with making sure that nothing like it could ever happen again. Its explorers and scholars survey ancient ruins, study what they recover and keep dangerous discoveries out of careless hands, all under the motto "Through knowledge, a safer tomorrow." Six years later, a new threat has emerged that could undo everything the Society was founded to protect.
 
 This is a long, original quest line that runs through Britain, Lornmere, and other new areas. It starts on the roads near Britain and your quest journal (`[quests`) keeps track of every lead.
+
+![Lornmere, frozen solid](images/lornmere.png)
+
 
 - **Two routes.** An honest adventurer serves the Crown. A **wanted character**, such as a fugitive, murderer or other outlaw, is drawn instead into the service of a fixer at the Fort of Stonewall, and sees the same story from the other side. The routes share the ending but not the journey.
 - **Rewards.** These include a unique title on each route and a permanent boost to your secondary skill pool. The final foe also contains other goodies that players should find rewarding.
@@ -54,6 +133,9 @@ My guiding principles for Ultima: Unforgotten:
 3. The launcher suggests `Games/Ultima Unforgotten` in your home folder for the game. Click **Change…** at the bottom of the window to pick another folder, then click **Install**. The launcher downloads the game there, about 3.2 GB, and adds shortcuts to your desktop and your Start menu or app menu. The shortcuts open the launcher file you downloaded, so leave it where it is, or move it somewhere you like before you open it the first time.
 4. While it downloads, you can click **Cancel** to stop; your game stays as it was until everything has arrived. When it's up to date, click **Play**. The launcher stays open, so you can click **Play** again to play a second account at the same time.
 5. At the login screen, type the username and password you want. If the account doesn't exist yet, the server creates it for you, so remember what you typed.
+
+![The launcher, up to date and ready to play](images/launcher.png)
+
 
 The launcher is the only thing you need to open each time you play. The game folder is shown at the bottom of the window. To move the game somewhere else later, click **Change…**, pick a folder and click **Install**: the launcher downloads the game there and uses it from then on. Your first folder stays as it was, with its saved login and settings, so you can change back to it.
 
@@ -127,6 +209,9 @@ Characters who choose The Star are the exception, and begin without a token, a T
 
 **Special moves** are up to five moves per weapon, unlocked at 70, 80, 90, 100 and 110 in both Tactics and your weapon's skill.
 - **Choosing them:** press the scroll button at the bottom of the special move bar. Each slot can hold any move found on that type of weapon, so bows pick from bow moves and maces from mace moves.
+
+![Choosing special moves for a longsword](images/special-moves.png)
+
 - Your choices are saved for every weapon of the same kind. Set up one katana, and the next one you pick up is ready to use.
 - Prefer the weapon's own moves? Leave them as they are, or bring them back with one button.
 
@@ -143,10 +228,7 @@ Characters who choose The Star are the exception, and begin without a token, a T
 - **Crafters:** choose **Repair** in your crafting menu, and a window lists everything you wear or carry that your craft can mend, with your chance of losing maximum. Repairs never fail. To make a repair contract or pick one item, choose **Choose an item yourself**.
 - **Repairing for other players:** click on a player and choose **Repair**, or choose **Repair another player's gear** in the window above. They're asked first, and once they agree, you both see the damaged gear they carry that your craft can mend. You name a price per point of durability (0 for a friend) and can change it at any time, while they tick what they'd like repaired. When they accept, you repair it where it is, so nobody hands anything over. They pay from their backpack and then their bank, and the gold goes to your bank. Stay within 3 paces of each other, and keep your tool on you (and a forge and anvil nearby for smithing).
 
-![A crafter naming a price to repair another player's gear](images/repair-service-price.png)
-
-
-![The other player's window, listing their gear with prices](images/repair-service-offer.png)
+![The crafter's side of the shared repair window, with the other player's gear and the price of each repair](images/repair-service.png)
 
 - Smiths, tailors and leatherworkers charge by what the item is, per point of durability:
 
@@ -226,6 +308,9 @@ Characters who choose The Star are the exception, and begin without a token, a T
 - **Black markets:** many merchants have a **Black Market** option with rare-material goods from their trade. Magic merchants also keep small lots of hard-to-find scrolls, brews and potions, and herbalists keep rare plants. Their stock changes at each restock, and scrolls bought this way can't be added to a spellbook.
 - **Transmogrify:** click a piece of gear in your backpack and choose **Transmogrify: Consume** to destroy it and add its look to your account's wardrobe. Click other gear of the same kind and choose **Transmogrify: Change Appearance** to give it that look, or type `[wardrobe` to see your collection. The window shows your character wearing the new look before you apply it. You can switch on a glow for gear with a look you don't have yet in the options, under Containers, and bind the **TransmogrifyItem** macro action to a key or mouse button to transmogrify whatever is under your cursor. It only changes how the item looks, and the look goes back if the item leaves your hands.
 
+![Changing an item's look, with your character wearing it](images/wardrobe-change.png)
+
+
 - **Trading gold:** to trade with another player, click them and choose **Trade**, type `[Trade` and target them, or drop an item on them. A gold window opens beside the trade window. It shows your own gold, in your backpack and your bank. Type what you want to give and press **Set**, and a check for that amount appears on your side of the trade, so you both see it. Your gold stays where it is until the trade completes, and if the trade is cancelled the check simply disappears. Setting an amount clears both checkmarks, so check the trade again before accepting. When you both accept, the gold comes from your backpack first and then your bank, and goes into the other player's bank.
 
 ![Trade on another player's menu](images/trade-menu.png)
@@ -239,6 +324,7 @@ Characters who choose The Star are the exception, and begin without a token, a T
 
 
 ![An item's page in the marketplace, where you choose how many to buy](images/marketplace-item.png)
+
 
 ---
 
@@ -353,5 +439,6 @@ I highly recommend checking out these other great and active forks as well:
 - **Memento:** https://discord.gg/eXAAjsRJA
 - **Secrets of Sosaria:** https://discord.gg/MBrRq323j
 - **Ultima: Hallowed Realms:** https://discord.gg/tmmE2HKbJ
+- **Confictura: Legend and Adventure:** https://confictura.net/
 
 See you in Sosaria and beyond.
