@@ -86,7 +86,7 @@ Until December 2026 we were called Ultima: Frost and Ember. That name came from 
 **Our launcher and client**
 
 - **One small download.** Our launcher installs the game on Windows or Linux and keeps it up to date. It also shows whether the server is up and how many people are playing.
-- **Our own client.** The game comes with our own version of TazUO, set up for the shard. New characters start with a ready-made layout, which you can change however you like.
+- **Our own client.** The game comes with its own client, built on TazUO and set up for the shard. New characters start with a ready-made layout, which you can change however you like.
 - **Spells on any key.** The macro editor lists the spells of every school, from Holy Man and Death Knight to Jester and Druid.
 - **Your choice of container windows.** Use a grid or the original window for your backpack, your bank and everything else.
 
@@ -141,9 +141,9 @@ The launcher is the only thing you need to open each time you play. The game fol
 
 If you'd rather download everything at once, the Releases page also has the whole game as a **Windows** (`.zip`) or **Linux** (`.tar.gz`) package. Unpack it wherever you like, keep the folder together, and open `UltimaUnforgottenLauncher.exe` or `UltimaUnforgottenLauncher` inside it.
 
-The launcher keeps the game up to date by itself: the TazUO client and the shard's maps, artwork and music. It downloads only what changed, so leave the `TazUO` and `Shared` folders to it and don't put your own files there. Your saved login and TazUO options stay as you set them. The **Server** choice in the launcher picks where you play: the Ultima: Unforgotten server, your own server on this computer, or another server's address. Beside it you can see whether that server is up and, when the server reports it, how many players are in the world. If the launcher won't open, `Start-Client-Direct-Windows.cmd` or `Start-Client-Direct-Linux.sh` starts the game directly, without checking for updates.
+The launcher keeps the game up to date by itself: the game client and the shard's maps, artwork and music. It downloads only what changed, so leave the `TazUO` and `Shared` folders to it and don't put your own files there. Your saved login and game options stay as you set them. The **Server** choice in the launcher picks where you play: the Ultima: Unforgotten server, your own server on this computer, or another server's address. Beside it you can see whether that server is up and, when the server reports it, how many players are in the world. If the launcher won't open, `Start-Client-Direct-Windows.cmd` or `Start-Client-Direct-Linux.sh` starts the game directly, without checking for updates.
 
-Two settings start out differently from a plain TazUO install. Click-to-walk pathfinding is off, and you can turn it on in TazUO's options if you like it. You talk to NPCs by double-clicking them, which you can switch off under **Double Click Talk** in `[help` → Preferences.
+Two settings start out differently from a plain TazUO install. Click-to-walk pathfinding is off, and you can turn it on in the game's options if you like it. You talk to NPCs by double-clicking them, which you can switch off under **Double Click Talk** in `[help` → Preferences.
 
 ---
 
@@ -162,7 +162,7 @@ Two settings start out differently from a plain TazUO install. Click-to-walk pat
 
 Characters who choose The Star are the exception, and begin without a token, a Traveller's Primer or gold.
 
-**Skills.** Press your Skills button or type `[skillbook` to open the **skills journal**, a two-page window with main skills on one side and secondary skills on the other. Each side has a running total. You can fold away skill groups, hide skills at 0, click the arrows to raise, lower or lock a skill, and click the gem beside a skill to use it. The classic skills window is still a click away. If its skill groups ever look wrong, click **Reset groups** in it; that resets the grouping only, not your skill values.
+**Skills.** Press your Skills button or type `[skillbook` to open the **skills journal**, a two-page window with main skills on one side and secondary skills on the other. Each side has a running total, and a bar shows how much of your rested bonus is left. You can fold away skill groups, hide skills at 0, click the arrows to raise, lower or lock a skill, and click the gem beside a skill to use it. The classic skills window is still a click away. If its skill groups ever look wrong, click **Reset groups** in it; that resets the grouping only, not your skill values.
 
 ![The skills journal](images/skills-journal.png)
 
@@ -178,6 +178,7 @@ Characters who choose The Star are the exception, and begin without a token, a T
   - +25 the first time three secondary skills reach 100;
   - +25 for reading a rare **Tome of Forgotten Trades**, found on champion bosses and in level 5 or higher treasure chests.
   Aliens have a pool of **2,000 points** instead, enough to grandmaster all twenty, so these bonuses don't apply to them.
+- **Jack of all trades.** When you begin a new character you can choose this temptation: a secondary pool of **800 points**, which can grow to 900, in return for a main skill cap of **400** that nothing raises. Aliens and Avatars can't choose it.
 - **Rested bonus.** While you actively play one character, your other characters on the same account rest, banking 1.0 skill point of rest an hour, up to 5.0. A rested character's skill gains each give an extra 0.1 until the rest is used up, within the usual skill caps. Standing idle for more than 10 minutes doesn't count, and you can turn it off in `[help` → Settings to save your rest for later.
 - **Shared Moongates.** Switch this on in `[help` → Settings and a character's moongates also lead to the lands your other characters on the same account have discovered. The Bottle World of Kuldar and the Black Knight's Vault still need the character's own discovery, because a character can be stranded there. Avatar characters and evil monster races only use their own discoveries.
 - **Stat gains** have no waiting time between gains, but are more difficult to gain.
@@ -318,7 +319,7 @@ Characters who choose The Star are the exception, and begin without a token, a T
 
 ![The gold window beside a trade, with a check for the gold in the trade window](images/trade-gold.png)
 
-- **The marketplace:** double-click a Merchant Advertiser board, or type `[Market`, to open the marketplace. It shows every item for sale on every player-run vendor in the world, all in one window, so you can shop without visiting each vendor. The one exception: Avatar characters see only other Avatar characters' shops, and permadeath characters see only other permadeath characters' shops. It works anywhere in a town, including its inns and banks, and in your own house. Search by name, pick a kind of item, and sort by price or by what's newest. Hover over an item to see its details, and click it for the price, the shop and where it stands. You can buy straight from the window: the gold comes from your backpack and then your bank, and the item goes to your backpack, or to your bank if your backpack is full. You can buy part of a stack of resources, reagents, bandages or arrows, such as 100 of a vendor's 500 ingots, and you pay that share of the stack's price. Other stacks, such as food, are sold whole. To sell, stock and price items on your own vendor as usual, and they appear in the marketplace for everyone. You're told when something sells while you're online.
+- **The marketplace:** double-click a Merchant Advertiser board, or type `[Market`, to open the marketplace. It shows every item for sale on every player-run vendor in the world, all in one window, so you can shop without visiting each vendor. The one exception: Avatar characters see only other Avatar characters' shops, and permadeath characters see only other permadeath characters' shops. It works anywhere in a town, including its inns and banks, and in your own house. Search by name, pick a kind of item, and sort by price or by what's newest. Hover over an item to see its details, and click it for the price, the shop and where it stands. You can buy straight from the window: the gold comes from your backpack and then your bank, and the item goes to your backpack, or to your bank if your backpack is full. You can buy part of a stack of resources, reagents, bandages or arrows, such as 100 of a vendor's 500 ingots, and you pay that share of the stack's price. Other stacks, such as food, are sold whole. To sell, stock and price items on your own vendor as usual, and they appear in the marketplace for everyone. You're told when something sells while you're online. **Your vendors** in the menu shows how much gold each of your vendors is holding, and **Buying and selling** lists your account's last 150 purchases and 150 sales, whether they were made in the marketplace or at the vendor.
 
 ![The marketplace, listing everything for sale on players' vendors](images/marketplace.png)
 
