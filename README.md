@@ -78,7 +78,7 @@ Until December 2026 we were called Ultima: Frost and Ember. That name came from 
 - **An original story.** Frost and Ember is a long quest line with two routes, new areas and its own music.
 - **Job boards.** The Royal Expeditionary Society offers hunts, purges and recoveries for three levels of difficulty, with optional challenges for extra pay. Sailors have a board of their own.
 - **Easier travel.** Anyone can use Mark and Recall scrolls, whatever their skill, and ships sail 25% faster.
-- **World map markers.** The map shows Sosaria's towns, moongates, banks, healers, stables and docks, along with its easier dungeons. The harder ones are yours to find.
+- **A map you fill in.** Visit a town, dungeon, cave or landmark and it goes on your world map for good. You choose which kinds of places the map shows.
 
 ![The world map around Britain, with the city's bank, healer, stable and docks marked](images/world-map.png)
 
@@ -183,6 +183,7 @@ Characters who choose The Star are the exception, and begin without a token, a T
 - **Shared Moongates.** Switch this on in `[help` → Settings and a character's moongates also lead to the lands your other characters on the same account have discovered. The Bottle World of Kuldar and the Black Knight's Vault still need the character's own discovery, because a character can be stranded there. Avatar characters and evil monster races only use their own discoveries.
 - **Stat gains** have no waiting time between gains, but are more difficult to gain.
 - **Weapons train their skills.** Besides Tactics and Anatomy, hitting with samurai swords trains Bushido, ninja weapons train Ninjitsu, knightly swords and maces train Knightship, axes train Lumberjacking, and pickaxes and shovels train Mining. Each skill's description in `[skill` lists its weapons.
+- **Samurai honour.** With at least 25 Bushido, type `[honour` and choose a creature that isn't hurt yet. Each hit you land on it raises your damage against it, up to 15% at 100 Bushido, and each miss takes a little away. It works with melee attacks, on one creature at a time.
 - **Pets train Taming.** You can gain Taming when your pets help kill creatures, as well as from taming and pet level-ups. You'll need pets that are harder to tame as your skill rises, and henchmen don't count.
 - **NPCs can teach** secondary skills as well as main skills.
 - **Stealing, Snooping and Begging** are main skills, so they count toward your total skill cap.
@@ -384,7 +385,17 @@ Press the **Treasury** button in `[help` at any time for the full explanation of
 ## Travel
 
 - **Mark** works in most locations now, except for dungeons, Skara Brae, Bottles and a few other places. Recall, Mark, Elemental Void and Elemental Rune scrolls work at any skill, so anyone can mark a rune and travel to it with them.
-- **The world map** shows the towns of Sosaria, its moongates, banks, healers, stables and docks, and the entrances of its Easy and Normal dungeons. The harder dungeons are left for you to find. Open the map with **World Map** in TazUO's menu, and right-click it to switch each kind of marker on or off.
+- **The world map** fills in as you explore. Open it with **World Map** in the menu.
+  - You know Sosaria's towns, with their banks, healers, stables and docks, and its moongates from the start. Everything else appears when you first visit it, and each character has their own map.
+  - A "?" marks a spot where you passed close to something you haven't explored. The more dangerous dungeons give no such hint.
+  - The button at the left of the map chooses what it shows: towns, dungeons, caves, points of interest, services, moongates and docks, unexplored places and your own markers. It also counts how many of each you've found. The font and size of the names are there too.
+  - Click a place to see what it is and how far away it is. The magnifying glass finds places and markers by name, or a spot by its coordinates.
+  - Right-click the map to add a marker of your own, with a name, a note, an icon and a colour. Right-click a marker to change or remove it.
+  - **Set waypoint** makes an arrow point to a place until you get there. Right-click the arrow to clear it.
+  - Your house, your boat, your body, your quests and the treasure you have a decoded map or a message for are marked by themselves, for as long as they matter. A quest is only marked in a place you've discovered, unless it gives you the coordinates.
+  - In a party, **Show to party** puts a place or marker on everyone's map until you take it back or leave the party.
+  - Right-click the map and choose **Move to its own window** to put it on a second screen. Close that window to bring it back.
+  - Everything else the map can show is in **Map settings** in its right-click menu.
 - Everything else about travel works as you'd expect.
 
 ---
@@ -400,6 +411,7 @@ Press the **Treasury** button in `[help` at any time for the full explanation of
 | `[g <message>` | Guild chat: say something to everyone in your guild. `[guild` works too. |
 | `[BackpackProgress` | What your next backpack upgrade needs. |
 | `[Trade` | Open a trade with the player you target, for gold or items. |
+| `[honour` | Honour an unhurt creature, so your hits on it grow stronger (needs 25 Bushido). |
 | `[keep` | Choose items to keep safe from selling, breaking down and throwing away. |
 | `[Market` | The marketplace: every item for sale on every player-run vendor in the world, to search and buy from. |
 | `[myhunger` | Whether you're well fed from a cooked dish, and for how long. |
